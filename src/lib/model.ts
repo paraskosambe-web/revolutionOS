@@ -3,10 +3,6 @@ export type Reason = 'Forgot' | 'Too tired' | 'No time' | 'Got distracted' | 'Di
 export type Habit = { id: string; name: string; description: string; createdAt: string; pauses: { start: string; end?: string }[]; deletedAt?: string };
 export type Entry = { date: string; habitId: string; status: Status; reason?: Reason; note?: string };
 export type Profile = { claimed: string[]; badges: string[] };
-<<<<<<< HEAD
-export type State = { habits: Habit[]; entries: Entry[]; profile: Profile; sample: boolean };
-export const emptyState = (): State => ({ habits: [], entries: [], profile: { claimed: [], badges: [] }, sample: false });
-=======
 export type FoodType = 'veg' | 'egg';
 export type FoodSnapshot = { foodId: string | number; name: string; category: string; type: FoodType; serving: string; kcal: number; protein_g: number; source: string };
 export type CalorieFood = Omit<FoodSnapshot, 'foodId'> & { id: string };
@@ -16,7 +12,6 @@ export type CaloriesState = { logs: LoggedFood[]; customFoods: CalorieFood[]; sa
 export type State = { habits: Habit[]; entries: Entry[]; profile: Profile; sample: boolean; calories: CaloriesState };
 export const emptyCalories = (): CaloriesState => ({ logs: [], customFoods: [], savedMeals: [] });
 export const emptyState = (): State => ({ habits: [], entries: [], profile: { claimed: [], badges: [] }, sample: false, calories: emptyCalories() });
->>>>>>> 6636646 (Add Calorie tracker feature)
 export const localDate = (date = new Date()) => `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
 export const addDays = (date: string, amount: number) => { const d = new Date(`${date}T12:00:00`); d.setDate(d.getDate() + amount); return localDate(d); };
 export const activeOn = (habit: Habit, date: string) => date >= habit.createdAt.slice(0, 10) && (!habit.deletedAt || date < habit.deletedAt.slice(0, 10)) && !habit.pauses.some(p => date >= p.start && (!p.end || date <= p.end));
@@ -39,14 +34,11 @@ export function completionFor(state: State, dates: string[], today = localDate()
   for (const date of dates) { const result = daily(state, date, today); if (result.habits.length === 0) continue; possible += result.habits.length; done += result.done; }
   return possible ? Math.round(done / possible * 100) : null;
 }
-<<<<<<< HEAD
-=======
 export function calorieTotals(items: Pick<LoggedFood, 'kcal' | 'protein_g' | 'servings'>[]) {
   return items.reduce((sum, item) => ({ kcal: sum.kcal + item.kcal * item.servings, protein_g: sum.protein_g + item.protein_g * item.servings }), { kcal: 0, protein_g: 0 });
 }
 export function calorieTotalsForDate(items: LoggedFood[], date: string) { return calorieTotals(items.filter(item => item.date === date)); }
 export function weeklyCalories(items: LoggedFood[], dates: string[]) { return dates.map(date => { const entries = items.filter(item => item.date === date); return { date, kcal: entries.length ? calorieTotals(entries).kcal : null }; }); }
->>>>>>> 6636646 (Add Calorie tracker feature)
 export function stats(state: State, today = localDate()) {
   let earned = 0, balance = 0, perfectDays = 0; const dates = new Set(state.entries.map(e => e.date));
   for (const h of state.habits) dates.add(h.createdAt.slice(0, 10));
