@@ -1,0 +1,552 @@
+[
+ {
+  "name": "Chapati / Poli (no ghee)",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 chapati",
+  "kcal": 73,
+  "protein_g": 2.1,
+  "source": "INDB ASC096",
+  "id": 1
+ },
+ {
+  "name": "Puran poli",
+  "category": "Sweets",
+  "type": "veg",
+  "serving": "1 roti",
+  "kcal": 196,
+  "protein_g": 5.1,
+  "source": "INDB ASC467",
+  "id": 2
+ },
+ {
+  "name": "Methi thepla",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 thepla",
+  "kcal": 126,
+  "protein_g": 3.3,
+  "source": "INDB OSR104",
+  "id": 3
+ },
+ {
+  "name": "Poha",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 161,
+  "protein_g": 3.3,
+  "source": "INDB BFP044",
+  "id": 4
+ },
+ {
+  "name": "Vegetable poha",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 177,
+  "protein_g": 4.8,
+  "source": "INDB BFP045",
+  "id": 5
+ },
+ {
+  "name": "Rava upma",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 157,
+  "protein_g": 3.5,
+  "source": "INDB BFP039",
+  "id": 6
+ },
+ {
+  "name": "Sabudana khichdi",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 508,
+  "protein_g": 7.4,
+  "source": "INDB OSR099",
+  "id": 7
+ },
+ {
+  "name": "Besan chilla",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 cheela",
+  "kcal": 71,
+  "protein_g": 4.1,
+  "source": "INDB OSR100",
+  "id": 8
+ },
+ {
+  "name": "Boiled rice",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 352,
+  "protein_g": 7.8,
+  "source": "INDB ASC113",
+  "id": 9
+ },
+ {
+  "name": "Vangi bhaat",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 538,
+  "protein_g": 15.4,
+  "source": "INDB BFP132",
+  "id": 10
+ },
+ {
+  "name": "Curd rice",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 423,
+  "protein_g": 12.4,
+  "source": "INDB ASC126",
+  "id": 11
+ },
+ {
+  "name": "Moong dal",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 139,
+  "protein_g": 7.4,
+  "source": "INDB ASC151",
+  "id": 12
+ },
+ {
+  "name": "Aloo gobi",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 187,
+  "protein_g": 3.3,
+  "source": "INDB ASC171",
+  "id": 13
+ },
+ {
+  "name": "Bhindi bhaji",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 184,
+  "protein_g": 3.0,
+  "source": "INDB BFP269",
+  "id": 14
+ },
+ {
+  "name": "Vangyache bharit",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 212,
+  "protein_g": 4.5,
+  "source": "INDB ASC177",
+  "id": 15
+ },
+ {
+  "name": "Aloo methi",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 bowl",
+  "kcal": 276,
+  "protein_g": 4.6,
+  "source": "INDB ASC175",
+  "id": 16
+ },
+ {
+  "name": "Masala chai",
+  "category": "Drinks",
+  "type": "veg",
+  "serving": "1 tea cup",
+  "kcal": 34,
+  "protein_g": 0.8,
+  "source": "INDB ASC001",
+  "id": 17
+ },
+ {
+  "name": "Boiled egg",
+  "category": "Egg",
+  "type": "egg",
+  "serving": "1 egg",
+  "kcal": 68,
+  "protein_g": 6.7,
+  "source": "INDB ASC056",
+  "id": 18
+ },
+ {
+  "name": "Fried egg",
+  "category": "Egg",
+  "type": "egg",
+  "serving": "1 egg",
+  "kcal": 129,
+  "protein_g": 6.7,
+  "source": "INDB ASC057",
+  "id": 19
+ },
+ {
+  "name": "Egg bhurji (per egg)",
+  "category": "Egg",
+  "type": "egg",
+  "serving": "1 egg",
+  "kcal": 109,
+  "protein_g": 7.2,
+  "source": "INDB ASC059",
+  "id": 20
+ },
+ {
+  "name": "Plain omelette",
+  "category": "Egg",
+  "type": "egg",
+  "serving": "1 omelette",
+  "kcal": 390,
+  "protein_g": 13.8,
+  "source": "INDB ASC061",
+  "id": 21
+ },
+ {
+  "name": "Egg curry",
+  "category": "Egg",
+  "type": "egg",
+  "serving": "1 bowl",
+  "kcal": 178,
+  "protein_g": 8.2,
+  "source": "INDB BFP240",
+  "id": 22
+ },
+ {
+  "name": "Jowar bhakri",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 medium",
+  "kcal": 140,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 23
+ },
+ {
+  "name": "Bajra bhakri",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 medium",
+  "kcal": 150,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 24
+ },
+ {
+  "name": "Rice bhakri",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 medium",
+  "kcal": 130,
+  "protein_g": 2.5,
+  "source": "Estimate",
+  "id": 25
+ },
+ {
+  "name": "Thalipeeth",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 medium",
+  "kcal": 200,
+  "protein_g": 6,
+  "source": "Estimate",
+  "id": 26
+ },
+ {
+  "name": "Pav",
+  "category": "Roti & bhakri",
+  "type": "veg",
+  "serving": "1 piece",
+  "kcal": 140,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 27
+ },
+ {
+  "name": "Masale bhaat",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 350,
+  "protein_g": 7,
+  "source": "Estimate",
+  "id": 28
+ },
+ {
+  "name": "Varan bhaat",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 350,
+  "protein_g": 10,
+  "source": "Estimate",
+  "id": 29
+ },
+ {
+  "name": "Dal khichdi",
+  "category": "Rice",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 320,
+  "protein_g": 10,
+  "source": "Estimate",
+  "id": 30
+ },
+ {
+  "name": "Varan",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 120,
+  "protein_g": 6,
+  "source": "Estimate",
+  "id": 31
+ },
+ {
+  "name": "Amti",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 130,
+  "protein_g": 6,
+  "source": "Estimate",
+  "id": 32
+ },
+ {
+  "name": "Pithla",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 180,
+  "protein_g": 8,
+  "source": "Estimate",
+  "id": 33
+ },
+ {
+  "name": "Matki usal",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 160,
+  "protein_g": 9,
+  "source": "Estimate",
+  "id": 34
+ },
+ {
+  "name": "Vatana usal",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 180,
+  "protein_g": 9,
+  "source": "Estimate",
+  "id": 35
+ },
+ {
+  "name": "Kadhi",
+  "category": "Dal & usal",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 100,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 36
+ },
+ {
+  "name": "Bharli vangi",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 180,
+  "protein_g": 3,
+  "source": "Estimate",
+  "id": 37
+ },
+ {
+  "name": "Batata bhaji",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 180,
+  "protein_g": 3,
+  "source": "Estimate",
+  "id": 38
+ },
+ {
+  "name": "Methi bhaji",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 110,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 39
+ },
+ {
+  "name": "Cabbage bhaji",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 100,
+  "protein_g": 3,
+  "source": "Estimate",
+  "id": 40
+ },
+ {
+  "name": "Koshimbir",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 70,
+  "protein_g": 3,
+  "source": "Estimate",
+  "id": 41
+ },
+ {
+  "name": "Thecha",
+  "category": "Bhaji",
+  "type": "veg",
+  "serving": "1 tbsp",
+  "kcal": 50,
+  "protein_g": 1,
+  "source": "Estimate",
+  "id": 42
+ },
+ {
+  "name": "Misal pav (2 pav)",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 550,
+  "protein_g": 18,
+  "source": "Estimate",
+  "id": 43
+ },
+ {
+  "name": "Vada pav",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 piece",
+  "kcal": 300,
+  "protein_g": 7,
+  "source": "Estimate",
+  "id": 44
+ },
+ {
+  "name": "Sabudana vada",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "2 pieces",
+  "kcal": 350,
+  "protein_g": 5,
+  "source": "Estimate",
+  "id": 45
+ },
+ {
+  "name": "Kanda bhaji",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 300,
+  "protein_g": 6,
+  "source": "Estimate",
+  "id": 46
+ },
+ {
+  "name": "Pav bhaji (2 pav)",
+  "category": "Breakfast",
+  "type": "veg",
+  "serving": "1 plate",
+  "kcal": 550,
+  "protein_g": 13,
+  "source": "Estimate",
+  "id": 47
+ },
+ {
+  "name": "Ukadiche modak",
+  "category": "Sweets",
+  "type": "veg",
+  "serving": "1 piece",
+  "kcal": 150,
+  "protein_g": 2,
+  "source": "Estimate",
+  "id": 48
+ },
+ {
+  "name": "Sheera",
+  "category": "Sweets",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 300,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 49
+ },
+ {
+  "name": "Shrikhand",
+  "category": "Sweets",
+  "type": "veg",
+  "serving": "1/2 katori",
+  "kcal": 220,
+  "protein_g": 6,
+  "source": "Estimate",
+  "id": 50
+ },
+ {
+  "name": "Besan ladoo",
+  "category": "Sweets",
+  "type": "veg",
+  "serving": "1 piece",
+  "kcal": 180,
+  "protein_g": 4,
+  "source": "Estimate",
+  "id": 51
+ },
+ {
+  "name": "Taak (buttermilk)",
+  "category": "Drinks",
+  "type": "veg",
+  "serving": "1 glass",
+  "kcal": 50,
+  "protein_g": 3,
+  "source": "Estimate",
+  "id": 52
+ },
+ {
+  "name": "Sol kadhi",
+  "category": "Drinks",
+  "type": "veg",
+  "serving": "1 glass",
+  "kcal": 90,
+  "protein_g": 1,
+  "source": "Estimate",
+  "id": 53
+ },
+ {
+  "name": "Milk (full cream)",
+  "category": "Drinks",
+  "type": "veg",
+  "serving": "1 glass",
+  "kcal": 170,
+  "protein_g": 8,
+  "source": "Estimate",
+  "id": 54
+ },
+ {
+  "name": "Curd",
+  "category": "Drinks",
+  "type": "veg",
+  "serving": "1 katori",
+  "kcal": 90,
+  "protein_g": 5,
+  "source": "Estimate",
+  "id": 55
+ }
+]
